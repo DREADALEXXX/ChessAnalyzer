@@ -38,7 +38,7 @@
 1. Склонируйте репозиторий:
 
 ```bash
-git clone ССЫЛКА_НА_РЕПОЗИТОРИЙ
+git clone https://github.com/DREADALEXXX/ChessAnalyzer
 ```
 
 2. Откройте проект в IntelliJ IDEA.
